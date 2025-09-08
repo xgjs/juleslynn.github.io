@@ -1,0 +1,170 @@
+<!-- 声明文档类型，告诉浏览器这是HTML5网页 -->
+<!DOCTYPE html>
+<!-- 网页开始，设置语言为英文（可改为zh-CN表示中文） -->
+<html lang="en">
+<head>
+    <!-- 设置网页字符编码为UTF-8，保证中文正常显示 -->
+    <meta charset="UTF-8">
+    <!-- 适配移动端，禁止用户缩放页面 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0">
+    <!-- 网页标题，显示在浏览器标签栏 -->
+    <title>汉中小吃</title>
+</head>
+
+<body>
+    <!-- 页面主标题，居中显示，字号很大 -->
+    <h2 align="center" style="font-size:50px;">汉中美食大全</h2>
+    <!-- 橙色分割线，宽度100%，高度4px -->
+    <hr width="100%" color="orange" size="4">
+    <!-- 导航链接，分别跳转到热门小吃、十大名菜、本地特产 -->
+    <p>
+        <a href="https://www.maigoo.com/top/427574.html" target="_blank" style="font-size:24px;">热门小吃</a>
+        <a href="https://www.maigoo.com/top/406307.html" style="font-size: 24px;">&nbsp;&nbsp;&nbsp;十大名菜</a>
+        <a href="https://www.maigoo.com/top/433602.html" style="font-size: 24px;">&nbsp;&nbsp;&nbsp;本地特产</a>
+    </p>
+    <!-- 美食条目1：汉中米皮，图片和文字并排 -->
+    <div style="display: flex; align-items: center;">
+        <!-- 美食图片，右侧留空隙 -->
+        <img src="images/3.jpg" style="width:300px; margin-right:20px;" >
+        <!-- 美食介绍，包含标题、描述、分享和点赞功能 -->
+        <p style="font-size:30px; margin:0;">
+            <strong><a href="https://www.maigoo.com/citiao/148330.html">汉中米皮<br></a></strong>
+            汉中米皮,是陕西南部汉中地区著名特色小吃，相传于秦汉，一般是把大米浸泡后磨成米浆，上蒸笼蒸成薄皮儿，趁热抹上菜籽油，切成条状。在汉中，城固面皮、勉县面皮、西乡面皮、洋县面皮、镇巴面皮等各县区各有自己的特色，分别代表了汉中面皮的不同流派，极大丰富了面皮的风味。
+            <!-- 分享按钮，点击弹出分享弹窗 -->
+            <img src="images/share.jpg" style="width:20px; margin-left:10px; cursor:pointer;" onclick="showSharePopup('https://www.maigoo.com/citiao/148330.html')">
+            <!-- 点赞功能，悬停变色，点击显示+1，两秒后恢复 -->
+            <span style="position:relative; display:inline-block;">
+                <img src="images/zan.jpg" style="width:20px; margin-left:10px; cursor:pointer;" id="zan1" onmouseover="zanHover(this)" onmouseout="zanOut(this)" onclick="zanClick(this)">
+                <span id="zan1plus" style="position:absolute; right:-25px; top:0; color:blue; font-size:18px; display:none;">+1</span>
+            </span>
+        </p>
+    </div>
+    <br/>
+    <!-- 灰色分割线，美化页面 -->
+    <hr style="height:6px; background:rgb(144, 140, 134); border:none; width:100%;">
+    <!-- 美食条目2：汉中菜豆腐 -->
+    <div style="display: flex; align-items: center;">
+        <img src="images/4.jpg" style="width:300px; margin-right:20px;" >
+        <p style="font-size:30px; margin:0;">
+            <strong><a href="https://www.maigoo.com/citiao/301705.html">汉中菜豆腐<br></strong></a>
+            菜豆腐是汉中人爱吃且百吃不厌的一种家常菜，制作历史悠久，十分讲究，原为招待客人的佳肴，如今成为汉中特色美食之一。其制作的主要原料是黄豆，经过浸泡、打磨成浆，用细箩或纱布滤去豆渣，煮沸，然后加入浆水菜酸汤点清待形成豆腐时，再滤出豆腐压成块。菜豆腐食用时非常讲究，吃时还要配小菜，小菜的配法也极有讲究，一般是将葱花、香菜、姜末、蒜泥、青椒、香油、芝麻、核桃仁末、油泼豆瓣酱、咸菜、红油辣子等拌匀入盘下饭。
+            <img src="images/share.jpg" style="width:20px; margin-left:10px; cursor:pointer;" onclick="showSharePopup('https://www.maigoo.com/citiao/301705.html')">
+            <span style="position:relative; display:inline-block;">
+                <img src="images/zan.jpg" style="width:20px; margin-left:10px; cursor:pointer;" id="zan2" onmouseover="zanHover(this)" onmouseout="zanOut(this)" onclick="zanClick(this)">
+                <span id="zan2plus" style="position:absolute; right:-25px; top:0; color:blue; font-size:18px; display:none;">+1</span>
+            </span>
+        </p>
+    </div> 
+    <br/>
+    <hr style="height:6px; background:rgb(144, 140, 134); border:none; width:100%;">
+    <!-- 美食条目3：汉中浆水面 -->
+    <div style="display: flex; align-items: center;">
+        <img src="images/5.jpg" style="width:300px; margin-right:20px;" >
+        <p style="font-size:30px; margin:0;">
+            <strong><a href="https://www.maigoo.com/citiao/148330.html">汉中浆水面<br></strong></a>
+            浆水面是陕甘地区人民比较喜欢吃的一道面，相传浆水面是汉高祖刘邦与丞相萧何在汉中居住时常吃，并起了浆水为名的浆水面。汉中浆水面的做法是将浆水菜切碎，炒锅注油，放葱姜蒜、干辣椒、浆水菜煸炒，加入浆水、盐、味精，做成浆水臊子，浇入煮好的面里即可。浆水面的特点是红白黄相间，入口酸辣清香，回味无穷，是汉中的名小吃。
+            <img src="images/share.jpg" style="width:20px; margin-left:10px; cursor:pointer;" onclick="showSharePopup('https://www.maigoo.com/citiao/148330.html')">
+            <span style="position:relative; display:inline-block;">
+                <img src="images/zan.jpg" style="width:20px; margin-left:10px; cursor:pointer;" id="zan3" onmouseover="zanHover(this)" onmouseout="zanOut(this)" onclick="zanClick(this)">
+                <span id="zan3plus" style="position:absolute; right:-25px; top:0; color:blue; font-size:18px; display:none;">+1</span>
+            </span>
+        </p>
+    </div>
+    <br/>
+    <hr style="height:6px; background:rgb(144, 140, 134); border:none; width:100%;">
+    <!-- 分享弹窗，点击分享按钮后显示 -->
+    <div id="sharePopup" style="display:none; position:fixed; left:50%; top:50%; transform:translate(-50%,-50%); background:#fff; border:1px solid #ccc; padding:20px; z-index:9999; box-shadow:0 2px 8px rgba(0,0,0,0.2);">
+        <h3>分享此页面</h3>
+        <!-- 显示要分享的网址 -->
+        <p id="shareUrl" style="word-break:break-all;"></p>
+        <!-- 分享到QQ和微信的按钮 -->
+        <button onclick="shareToQQ()">分享到QQ</button>
+        <button onclick="shareToWeChat()">分享到微信</button>
+        <!-- 二维码图片，扫码即可分享 -->
+        <br><img id="wechatQr" src="" style="width:120px;display:none;margin-top:10px;">
+        <!-- 关闭弹窗按钮 -->
+        <button onclick="closeSharePopup()">关闭</button>
+    </div>
+    <!-- JavaScript代码区，负责弹窗、二维码、点赞等交互功能 -->
+    <script>
+        // 显示分享弹窗，并设置分享网址
+        function showSharePopup(url) {
+            document.getElementById('sharePopup').style.display = 'block'; // 显示弹窗
+            document.getElementById('shareUrl').innerText = url; // 设置分享网址
+            window.currentShareUrl = url; // 保存当前网址
+        }
+        // 关闭分享弹窗
+        function closeSharePopup() {
+            document.getElementById('sharePopup').style.display = 'none'; // 隐藏弹窗
+        }
+        // 判断是否为手机端
+        function isMobile() {
+            return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+        }
+        // 生成QQ分享二维码或手机端自动跳转
+        function shareToQQ() {
+            var url = window.currentShareUrl || '';
+            if (isMobile()) {
+                // 手机端，尝试唤起QQ分享（部分安卓可用）
+                window.location.href = 'mqqapi://share/to_fri?src_type=web&file_type=news&share_id=1101685687&url=' + encodeURIComponent(url);
+                // 或者提示用户用QQ自带浏览器打开
+                setTimeout(function(){
+                    alert('如未自动跳转，请用QQ自带浏览器打开本页面进行分享');
+                }, 1000);
+            } else {
+                var qr = document.getElementById('wechatQr');
+                qr.src = 'https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=' + encodeURIComponent(url); // 用接口生成二维码
+                qr.style.display = 'block'; // 显示二维码
+                alert('请用QQ扫一扫下方二维码分享：'); // 提示用户扫码
+            }
+        }
+        // 生成微信分享二维码或手机端自动跳转
+        function shareToWeChat() {
+            var url = window.currentShareUrl || '';
+            if (isMobile()) {
+                // 手机端，尝试唤起微信App（部分安卓可用）
+                window.location.href = 'weixin://dl/business/?ticket=' + encodeURIComponent(url);
+                // 或者提示用户用微信自带浏览器打开
+                setTimeout(function(){
+                    alert('如未自动跳转，请用微信自带浏览器打开本页面进行分享');
+                }, 1000);
+            } else {
+                var qr = document.getElementById('wechatQr');
+                qr.src = 'https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=' + encodeURIComponent(url); // 用接口生成二维码
+                qr.style.display = 'block'; // 显示二维码
+                alert('请用微信扫一扫下方二维码分享：'); // 提示用户扫码
+            }
+        }
+        // 点赞图标悬停时切换为蓝色
+        function zanHover(img) {
+            if (!img.dataset.clicked) {
+                img.src = 'images/zan1.jpg';
+            }
+        }
+        // 点赞图标移开时恢复原色
+        function zanOut(img) {
+            if (!img.dataset.clicked) {
+                img.src = 'images/zan.jpg';
+            }
+        }
+        // 点赞点击，切换图片并显示+1，两秒后恢复
+        function zanClick(img) {
+            var plus = document.getElementById(img.id + 'plus');
+            if (!img.dataset.clicked || img.dataset.clicked === 'false') {
+                img.src = 'images/zan1.jpg'; // 切换为蓝色
+                img.dataset.clicked = 'true'; // 标记已点击
+                if (plus) plus.style.display = 'inline'; // 显示+1
+                setTimeout(function() {
+                    if (plus) plus.style.display = 'none'; // 2秒后隐藏+1
+                    img.src = 'images/zan.jpg'; // 恢复原图
+                    img.dataset.clicked = 'false'; // 取消点击标记
+                }, 2000);
+            } else {
+                img.src = 'images/zan.jpg'; // 再次点击还原
+                img.dataset.clicked = 'false';
+                if (plus) plus.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
